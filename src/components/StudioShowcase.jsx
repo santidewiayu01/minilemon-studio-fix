@@ -167,7 +167,7 @@ const StudioShowcase = () => {
                 <motion.img
                   key={active.id}
                   src={active.image}
-                  alt={`Aktivitas divisi ${active.name} di Studio Minilemon`}
+                  alt={`Aktivitas divisi ${active.name} di Studio MiniLemon`}
                   custom={direction}
                   variants={slideVariants}
                   initial="enter"

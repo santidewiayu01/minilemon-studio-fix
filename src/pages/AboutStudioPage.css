@@ -1,0 +1,26 @@
+.about-page__hero {
+  isolation: isolate;
+}
+
+.about-page__hero::after {
+  position: absolute;
+  z-index: -1;
+  right: 6%;
+  bottom: -16rem;
+  width: 36rem;
+  height: 36rem;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgb(110 231 255 / 9%), transparent 68%);
+  content: "";
+  pointer-events: none;
+}
+
+.about-page__photo-stack img {
+  object-position: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-page__service-card {
+    transition: none;
+  }
+}

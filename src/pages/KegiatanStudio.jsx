@@ -228,7 +228,7 @@ const PipelineCard = ({ division, index, total }) => {
       <div className="relative aspect-[4/3] overflow-hidden">
         <img
           src={division.image}
-          alt={`Aktivitas divisi ${division.name} di Studio Minilemon`}
+          alt={`Aktivitas divisi ${division.name} di Studio MiniLemon`}
           className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out hover:scale-[1.07]"
           loading="lazy"
         />

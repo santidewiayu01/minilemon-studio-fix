@@ -258,7 +258,7 @@ const Company = () => {
           <div className="max-w-2xl mb-14" data-aos="fade-up">
             <span className="kicker-studio mb-4 block">Delapan Divisi</span>
             <h2 className="font-display font-bold text-3xl md:text-[2.75rem] leading-[1.05] tracking-tight text-frost">
-              Divisi kreatif Studio Minilemon.
+              Divisi kreatif Studio MiniLemon.
             </h2>
           </div>
 

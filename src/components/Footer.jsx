@@ -27,7 +27,7 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-5 md:px-8 grid sm:grid-cols-2 md:grid-cols-4 gap-10 mb-10">
         <div>
           <Link to="/" className="flex items-center gap-2.5 mb-3">
-            <img src={logo} alt="Studio Minilemon" className="h-7 w-auto" />
+            <img src={logo} alt="Studio MiniLemon" className="h-7 w-auto" />
           </Link>
           <p className="text-frost/60 text-sm max-w-xs">
             Studio kreatif yang memproduksi konten visual, animasi, branding,
@@ -39,8 +39,9 @@ const Footer = () => {
           <h4 className="font-display font-semibold mb-3 text-gold">Jelajahi</h4>
           <ul className="space-y-2 text-sm text-frost/70">
             <li><a href="#hero" onClick={(e) => handleAnchor(e, "hero")} className="hover:text-gold transition-colors">Beranda</a></li>
-            <li><a href="#about-studio" onClick={(e) => handleAnchor(e, "about-studio")} className="hover:text-gold transition-colors">Tentang Studio</a></li>
+            <li><Link to="/tentang-studio" className="hover:text-gold transition-colors">Tentang Studio</Link></li>
             <li><Link to="/kegiatan-studio" className="hover:text-gold transition-colors">Aktivitas Divisi</Link></li>
+            <li><Link to="/komik" className="hover:text-gold transition-colors">Komik MiniLemon</Link></li>
             <li><a href="#internship" onClick={(e) => handleAnchor(e, "internship")} className="hover:text-gold transition-colors">Program Magang</a></li>
             <li><a href="#studio-location" onClick={(e) => handleAnchor(e, "studio-location")} className="hover:text-gold transition-colors">Studio Kami</a></li>
           </ul>
@@ -87,7 +88,7 @@ const Footer = () => {
       </div>
 
       <div className="max-w-7xl mx-auto px-5 md:px-8 border-t border-frost/15 pt-6 text-center text-sm text-frost/50">
-        © {year} Studio Minilemon. Studio kreatif, produksi, dan tempat magang industri kreatif.
+        © {year} Studio MiniLemon. Studio kreatif, produksi, dan tempat magang industri kreatif.
       </div>
     </footer>
   );

@@ -158,7 +158,7 @@ const Hero = () => {
         <div ref={contentRef} className="order-2 lg:order-1 pt-2 pb-14 lg:py-0 will-change-transform">
           <div className="flex items-center gap-2.5 mb-6">
             <span className="h-1.5 w-1.5 rounded-full bg-gold animate-orbit-pulse" />
-            <span className="kicker-studio">Minilemon Studio</span>
+            <span className="kicker-studio">MiniLemon Studio</span>
             <span className="h-px w-8 bg-frost/25" />
             <span className="kicker-studio text-frost/45">Creative Technology Studio</span>
           </div>

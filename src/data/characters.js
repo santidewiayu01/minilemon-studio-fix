@@ -134,7 +134,7 @@ const characters = [
     subject: "Paman Togar",
     tagline: "Yang penting aku senang dulu!",
     description:
-      "Tigor merupakan paman Togar yang sangat menyukai cokelat. Ia dipercaya untuk menjaga anak-anak Mini Lemon, tetapi sering kali kurang berhasil menjalankan tanggung jawabnya. Sifatnya yang keras kepala, gemar membanggakan diri, dan lebih mengutamakan kepentingannya sendiri sering membuat keadaan menjadi lebih rumit.",
+      "Tigor merupakan paman Togar yang sangat menyukai cokelat. Ia dipercaya untuk menjaga anak-anak MiniLemon, tetapi sering kali kurang berhasil menjalankan tanggung jawabnya. Sifatnya yang keras kepala, gemar membanggakan diri, dan lebih mengutamakan kepentingannya sendiri sering membuat keadaan menjadi lebih rumit.",
     traits: ["Keras Kepala", "Suka Pamer", "Egois"],
     favThing: "Cokelat kesukaannya",
   },
@@ -148,7 +148,7 @@ const characters = [
     subject: "Robot Canggih",
     tagline: "Data lengkap, siap membantu!",
     description:
-      "RU-D1 merupakan robot canggih hasil karya Bibie yang dibekali berbagai teknologi modern. Robot ini mampu mengumpulkan serta memproses informasi dengan cepat dan akurat, sehingga menjadi asisten andal dalam setiap petualangan dan misi penting Mini Lemon.",
+      "RU-D1 merupakan robot canggih hasil karya Bibie yang dibekali berbagai teknologi modern. Robot ini mampu mengumpulkan serta memproses informasi dengan cepat dan akurat, sehingga menjadi asisten andal dalam setiap petualangan dan misi penting MiniLemon.",
     traits: ["Cerdas", "Cepat", "Andal"],
     favThing: "Database canggihnya",
   },

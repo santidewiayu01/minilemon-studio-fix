@@ -19,6 +19,22 @@ npm run build
 
 Hasil build ada di folder `dist/`.
 
+## Konfigurasi API
+
+Salin `.env.example` menjadi `.env.local` dan atur `VITE_API_BASE_URL` ke base
+API hingga prefix `/api/v1` (contoh lokal: `http://localhost:8000/api/v1`).
+Comic Landing Page mengambil iklan aktif dari `GET {VITE_API_BASE_URL}/ads`.
+Panel admin di `/admin/advertisements` memakai API admin dan sesi cookie Laravel
+Sanctum yang sudah ada; tidak ada token admin di frontend.
+Formulir Kontak mengirim pesan ke `POST {VITE_API_BASE_URL}/contact-messages`.
+Pesan admin dikelola di `/admin/contact-messages` menggunakan sesi Sanctum yang sama.
+
+Untuk autentikasi Sanctum lokal, buka frontend melalui
+`http://localhost:5173` agar origin dan host cookie sesuai konfigurasi backend.
+Pastikan origin frontend juga diizinkan oleh CORS dan Sanctum stateful domains.
+Variabel ini hanya berisi URL API, bukan kredensial. Restart Vite setelah
+mengubah environment variable.
+
 ## Struktur Folder
 
 ```

@@ -3,7 +3,7 @@ import reno from "../assets/image company/Reno.webp";
 import heri from "../assets/image company/Heri.webp";
 import watin from "../assets/image company/Watin.webp";
 
-// Studio Minilemon team
+// Studio MiniLemon team
 import arif from "../assets/image company/Arif.webp";
 import abdan from "../assets/image company/Abdan.webp";
 import andepp from "../assets/image company/Andepp.webp";
@@ -17,8 +17,8 @@ const companyData = {
   about: {
     title: "Tentang Kami",
     content: [
-      "Studio Minilemon adalah studio kreatif yang bergerak di bidang produksi konten visual, animasi, branding, dan media digital. Kami merancang, memproduksi, dan menghadirkan karya visual mulai dari konsep, ilustrasi, model 3D, hingga hasil akhir yang siap tayang.",
-      "Selain menjadi rumah produksi, Studio Minilemon juga menjadi tempat praktik industri dan magang bagi siswa maupun mahasiswa yang ingin belajar langsung dalam lingkungan kerja kreatif profesional — mendampingi mereka membangun portofolio nyata melalui delapan divisi kreatif studio.",
+      "Studio MiniLemon adalah studio kreatif yang bergerak di bidang produksi konten visual, animasi, branding, dan media digital. Kami merancang, memproduksi, dan menghadirkan karya visual mulai dari konsep, ilustrasi, model 3D, hingga hasil akhir yang siap tayang.",
+      "Selain menjadi rumah produksi, Studio MiniLemon juga menjadi tempat praktik industri dan magang bagi siswa maupun mahasiswa yang ingin belajar langsung dalam lingkungan kerja kreatif profesional — mendampingi mereka membangun portofolio nyata melalui delapan divisi kreatif studio.",
     ],
   },
 
@@ -37,7 +37,7 @@ const companyData = {
       label: "Awal Mula",
       title: "Dari ruang kerja kecil, satu visi besar",
       description:
-        "Studio Minilemon dimulai dari sekelompok kreator yang ingin memproduksi karya visual berkualitas industri — sambil percaya bahwa proses itu sendiri layak dibagikan ke generasi berikutnya.",
+        "Studio MiniLemon dimulai dari sekelompok kreator yang ingin memproduksi karya visual berkualitas industri — sambil percaya bahwa proses itu sendiri layak dibagikan ke generasi berikutnya.",
     },
     {
       label: "Bertumbuh",
@@ -55,7 +55,7 @@ const companyData = {
       label: "Hari Ini",
       title: "Terus berkarya, terus membuka jalan",
       description:
-        "Kini Studio Minilemon terus memproduksi karya untuk klien sekaligus menjadi ruang belajar bagi ratusan peserta magang yang membangun portofolio nyata mereka di sini.",
+        "Kini Studio MiniLemon terus memproduksi karya untuk klien sekaligus menjadi ruang belajar bagi ratusan peserta magang yang membangun portofolio nyata mereka di sini.",
     },
   ],
 
@@ -74,11 +74,11 @@ const companyData = {
     { name: "Wathin Ciptawan", position: "Special Partner", image: watin },
   ],
 
-  // General team structure of Studio Minilemon. Individual members are not
+  // General team structure of Studio MiniLemon. Individual members are not
   // mapped to a single division here since that day-to-day assignment
   // shifts per project — the studio-wide roster is shown instead.
   team: {
-    title: "Tim Studio Minilemon",
+    title: "Tim Studio MiniLemon",
     members: [
       { name: "Arif Rakhman H", image: arif },
       { name: "Fikri Abdan", image: abdan },

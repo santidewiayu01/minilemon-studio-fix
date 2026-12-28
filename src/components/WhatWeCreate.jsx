@@ -59,7 +59,7 @@ const WhatWeCreate = () => {
             What We Create
           </h2>
           <p className="text-ink/70">
-            Lima bidang kreatif yang saling terhubung dalam setiap karya Mini Lemon.
+            Lima bidang kreatif yang saling terhubung dalam setiap karya MiniLemon.
           </p>
         </div>
 

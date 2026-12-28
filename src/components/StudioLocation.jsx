@@ -24,7 +24,7 @@ const StudioLocation = () => {
             Studio Kami
           </h2>
           <p className="text-ink/60 leading-relaxed">
-            Studio nyata tempat setiap karya Studio Minilemon dirancang, diproduksi,
+            Studio nyata tempat setiap karya Studio MiniLemon dirancang, diproduksi,
             dan tempat peserta magang belajar langsung di lingkungan kerja kreatif.
           </p>
         </div>
@@ -36,7 +36,7 @@ const StudioLocation = () => {
             className="photo-frame relative rounded-2xl overflow-hidden min-h-[340px] md:min-h-[420px]"
           >
             <iframe
-              title="Lokasi Studio Minilemon"
+              title="Lokasi Studio MiniLemon"
               src={MAPS_EMBED_SRC}
               className="absolute inset-0 w-full h-full grayscale-[15%] contrast-[1.05]"
               loading="lazy"
@@ -49,7 +49,7 @@ const StudioLocation = () => {
             <div className="photo-frame relative rounded-2xl overflow-hidden group">
               <img
                 src={studioDetail}
-                alt="Fasad Studio Minilemon"
+                alt="Fasad Studio MiniLemon"
                 className="w-full h-48 md:h-56 object-cover transition-transform duration-500 group-hover:scale-105"
               />
             </div>

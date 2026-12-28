@@ -320,7 +320,7 @@ const InternshipProgram = () => {
                 <motion.img
                   key={stage.id}
                   src={stage.image}
-                  alt={`Aktivitas tahap ${stage.label} program magang Studio Minilemon`}
+                  alt={`Aktivitas tahap ${stage.label} program magang Studio MiniLemon`}
                   initial={{ opacity: 0, scale: 1.06 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.97 }}

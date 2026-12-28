@@ -207,7 +207,7 @@ const ActivityCard = ({ activity, index, total }) => {
       <div className="relative h-full w-full overflow-hidden rounded-[1.75rem] bg-ink shadow-[0_20px_45px_-24px_rgba(15,31,58,0.45)] transition-shadow duration-500 group-hover:shadow-[0_32px_60px_-20px_rgba(15,31,58,0.55)]">
         <div className="tech-grid absolute inset-0 z-[1] opacity-[0.12] mix-blend-overlay pointer-events-none" aria-hidden="true" />
 
-        <CardMedia src={activity.image} alt={`Aktivitas divisi ${activity.name} di Studio Minilemon`} parallax={activity.parallax} />
+        <CardMedia src={activity.image} alt={`Aktivitas divisi ${activity.name} di Studio MiniLemon`} parallax={activity.parallax} />
 
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/25 to-transparent" aria-hidden="true" />
 

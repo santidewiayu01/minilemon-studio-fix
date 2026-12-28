@@ -1,4 +1,4 @@
-// Single source of truth for Studio Minilemon's 8 creative divisions.
+// Single source of truth for Studio MiniLemon's 8 creative divisions.
 // Used by the Divisions section, the Activities section, Our Works,
 // the Internship Program section, and the Kegiatan Studio page —
 // so an edit here updates the whole site consistently.

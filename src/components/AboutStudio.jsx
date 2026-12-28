@@ -178,7 +178,7 @@ const AboutStudio = () => {
           >
             <img
               src={studioDetail}
-              alt="Detail area kerja Studio Minilemon"
+              alt="Detail area kerja Studio MiniLemon"
               className="w-full h-28 md:h-36 object-cover"
               loading="lazy"
             />
@@ -193,7 +193,7 @@ const AboutStudio = () => {
           >
             <img
               src={studioFront}
-              alt="Kantor Studio Minilemon"
+              alt="Kantor Studio MiniLemon"
               className="w-full h-72 md:h-[26rem] object-cover [filter:saturate(1.06)_contrast(1.04)]"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-void/45 via-transparent to-transparent" />
@@ -248,7 +248,7 @@ const AboutStudio = () => {
               </p>
             </div>
             <p className="font-display font-bold text-ink text-sm leading-snug mb-2.5">
-              Studio Minilemon HQ
+              Studio MiniLemon HQ
             </p>
             <div className="flex items-center gap-1.5 text-ink/55 text-xs mb-1.5">
               <FaMapMarkerAlt className="text-[10px] shrink-0" />
@@ -291,10 +291,10 @@ const AboutStudio = () => {
           </div>
 
           <Link
-            to="/tentang"
+            to="/tentang-studio"
             className="btn-ghost group inline-flex items-center gap-2.5 text-ink font-display font-semibold px-7 py-3.5"
           >
-            Kenali Studio Kami Lebih Jauh{" "}
+            Selengkapnya{" "}
             <FaArrowRight className="transition-transform duration-300 group-hover:translate-x-1" />
           </Link>
         </motion.div>

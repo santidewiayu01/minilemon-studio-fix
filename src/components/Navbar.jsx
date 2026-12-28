@@ -5,13 +5,10 @@ import logo from "../assets/logo/logo.webp";
 import { scrollToTarget } from "../scroll/lenis";
 
 // Anchor links scroll within the homepage; `route` links are real pages.
-// Keeping the navbar to five destinations (plus the CTA) is deliberate —
-// every item here answers a distinct question a visitor has ("what is
-// this studio", "what do they actually make", "how do I join") instead of
-// exposing every section of the homepage as its own link.
 const navLinks = [
   { label: "Beranda", type: "anchor", to: "hero" },
-  { label: "Tentang Studio", type: "anchor", to: "about-studio" },
+  { label: "Komik", type: "route", to: "/komik" },
+  { label: "Tentang Studio", type: "route", to: "/tentang-studio" },
   { label: "Aktivitas Divisi", type: "route", to: "/kegiatan-studio" },
   { label: "Magang", type: "anchor", to: "internship" },
   { label: "Kontak", type: "anchor", to: "contact" },
@@ -29,11 +26,12 @@ const Navbar = () => {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // The homepage opens on the new cinematic (dark) Hero, so the navbar
-  // needs light text there — but every other route still opens on the
-  // legacy light/cream palette, so only the un-scrolled homepage should
-  // ever get the "on dark video" treatment.
-  const onDarkHero = location.pathname === "/" && !scrolled;
+  // These routes open on a dark hero, so the transparent navbar stays legible.
+  const onDarkHero =
+    (location.pathname === "/" ||
+      location.pathname === "/komik" ||
+      location.pathname === "/tentang-studio") &&
+    !scrolled;
 
   const handleNav = (sectionId) => {
     setOpen(false);
@@ -53,11 +51,11 @@ const Navbar = () => {
     >
       <nav className="max-w-7xl mx-auto px-5 md:px-8 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
-          <img src={logo} alt="Mini Lemon" className="h-8 md:h-9 w-auto" />
+          <img src={logo} alt="MiniLemon" className="h-8 md:h-9 w-auto" />
         </Link>
 
         <ul
-          className={`hidden md:flex items-center gap-9 lg:gap-10 font-display font-medium transition-colors duration-300 ${
+          className={`hidden md:flex items-center gap-3 lg:gap-8 font-display text-xs lg:text-base font-medium transition-colors duration-300 ${
             onDarkHero ? "text-frost" : "text-ink"
           }`}
         >
@@ -66,8 +64,15 @@ const Navbar = () => {
               <li key={link.to}>
                 <Link
                   to={link.to}
-                  className={`relative py-1 transition-colors after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[3px] after:w-0 after:transition-all hover:after:w-full ${
-                    onDarkHero ? "hover:text-gold after:bg-gold" : "hover:text-leaf-dark after:bg-lemon-dark"
+                  aria-current={location.pathname === link.to ? "page" : undefined}
+                  className={`relative py-1 transition-colors after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[3px] after:transition-all hover:after:w-full ${
+                    onDarkHero
+                      ? `hover:text-gold after:bg-gold ${
+                          location.pathname === link.to ? "text-gold after:w-full" : "after:w-0"
+                        }`
+                      : `hover:text-leaf-dark after:bg-lemon-dark ${
+                          location.pathname === link.to ? "text-lemon-dark after:w-full" : "after:w-0"
+                        }`
                   }`}
                 >
                   {link.label}
@@ -115,6 +120,7 @@ const Navbar = () => {
                   <Link
                     to={link.to}
                     onClick={() => setOpen(false)}
+                    aria-current={location.pathname === link.to ? "page" : undefined}
                     className="block w-full text-left py-3 border-b border-ink/8 text-ink"
                   >
                     {link.label}
