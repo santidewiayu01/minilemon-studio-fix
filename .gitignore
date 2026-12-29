@@ -5,6 +5,10 @@ node_modules
 dist
 dist-ssr
 
+# Large comic PDFs are hosted on Google Drive
+/data komik/*.pdf
+/public/downloads/*.pdf
+
 # Env
 .env
 .env.local

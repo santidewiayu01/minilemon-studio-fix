@@ -18,7 +18,10 @@ import "./ComicLandingPage.css";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const COMIC_PDF_URL = "/downloads/komik-petualangan-minilemon-kota-pahlawan.pdf";
+const COMIC_PDF_PREVIEW_URL =
+  "https://drive.google.com/file/d/1mvyJm4Ui4R8wg87-_YuwEqMhLPbXcZpe/preview";
+const COMIC_PDF_DOWNLOAD_URL =
+  "https://drive.google.com/uc?export=download&id=1mvyJm4Ui4R8wg87-_YuwEqMhLPbXcZpe";
 const AD_REFRESH_INTERVAL_MS = 60_000;
 const CHARACTER_IDS = ["ucup", "togar", "bibie", "wayan"];
 const COMIC_CHARACTERS = characters.filter((character) =>
@@ -181,8 +184,9 @@ const ComicLandingPage = () => {
       </p>
       <a
         className="comic-button comic-button--gold"
-        href={COMIC_PDF_URL}
-        download="Komik Petualangan MiniLemon ke Kota Pahlawan.pdf"
+        href={COMIC_PDF_DOWNLOAD_URL}
+        target="_blank"
+        rel="noopener noreferrer"
       >
         <FaDownload aria-hidden="true" /> Unduh PDF
       </a>
@@ -230,8 +234,9 @@ const ComicLandingPage = () => {
               </button>
               <a
                 className="comic-button comic-button--outline"
-                href={COMIC_PDF_URL}
-                download="Komik Petualangan MiniLemon ke Kota Pahlawan.pdf"
+                href={COMIC_PDF_DOWNLOAD_URL}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 <FaDownload aria-hidden="true" /> Download Komik
               </a>
@@ -452,8 +457,9 @@ const ComicLandingPage = () => {
             </div>
             <a
               className="comic-button comic-button--gold"
-              href={COMIC_PDF_URL}
-              download="Komik Petualangan MiniLemon ke Kota Pahlawan.pdf"
+              href={COMIC_PDF_DOWNLOAD_URL}
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <FaDownload aria-hidden="true" /> Download Komik PDF
             </a>
@@ -508,19 +514,28 @@ const ComicLandingPage = () => {
               </button>
             </div>
             <div className="comic-preview__viewer-shell">
-              <object
+              <iframe
                 className="comic-preview__viewer"
-                data={`${COMIC_PDF_URL}#page=${previewPage}`}
-                type="application/pdf"
+                src={`${COMIC_PDF_PREVIEW_URL}#page=${previewPage}`}
                 aria-label={`Preview halaman ${previewPage} dari komik MiniLemon`}
+                title={`Preview halaman ${previewPage} dari komik MiniLemon`}
+                allow="autoplay"
+                referrerPolicy="no-referrer"
               >
                 {previewFallback}
-              </object>
+              </iframe>
             </div>
             <p className="comic-preview__hint">
-              PDF ditampilkan langsung di sini. File berukuran 226 MB, jadi
-              pemuatan awal dapat memerlukan waktu. Jika viewer tidak tersedia,
-              gunakan tautan unduh pada pesan fallback.
+              Google Drive tidak dapat menampilkan pratinjau karena file terlalu
+              besar. Kamu tetap dapat{" "}
+              <a
+                href={COMIC_PDF_DOWNLOAD_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                mengunduh PDF
+              </a>{" "}
+              atau membuka preview langsung di Google Drive.
             </p>
           </div>
         </div>
